@@ -1,9 +1,9 @@
 {
   "service": "BKK FloodWay Map",
-  "relayUpdatedAt": "2026-12-10T19:48:26Z",
+  "relayUpdatedAt": "2026-12-11T10:18:50Z",
   "sourceFetch": "OK",
-  "generatedAt": 1796932106327,
-  "latestMonitoringSampleAt": 1796929666000,
+  "generatedAt": 1796984331035,
+  "latestMonitoringSampleAt": 1796983666000,
   "status": "NORMAL",
   "monitoringFreshness": "FRESH",
   "operatingMode": "NORMAL",
